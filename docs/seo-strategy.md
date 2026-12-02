@@ -1,0 +1,2 @@
+# SEO
+Home: servicios técnicos integrales Costa Rica. Divisiones: intención de marca y resumen, enlazar a sitios especializados para evitar duplicar sus contenidos. Sectores: mantenimiento empresarial. Contratos: mantenimiento preventivo. Cobertura: disponibilidad real. Expandir con datos de Search Console y Keyword Planner; no crear páginas locales repetitivas. Actualizar canonical y sitemap al adquirir dominio. Configurar GA4/GTM con consentimiento y sin PII; medir clics y leads confirmados por separado. Validar Lighthouse, schema y enlaces antes de lanzamiento.

@@ -1,0 +1,2 @@
+# Estrategia comercial
+Priorizar administradores de propiedades, restaurantes y hoteles. Ofrecer diagnóstico y propuesta con inventario, alcance, exclusiones, frecuencia, responsables y precio. CRM: nuevo, calificado, visita, cotizado, aprobado, ejecutado, facturado, seguimiento. Registrar origen, división, ubicación general y consentimiento. No prometer SLA sin capacidad. Seguimiento tras cotización y recordatorio de mantenimiento acordado.
